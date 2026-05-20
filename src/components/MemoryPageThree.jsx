@@ -1,36 +1,35 @@
-function MemoryPageTwo() {
-    return (
-        <section className="memory-page-two">
-            <div className="memory-two-container">
-                <div className="memory-two-photo two-photo-one">
-                    <img src="/images/7.jpg" alt="Հիշողություն 4" />
-                </div>
+import "../../src/styles/memoryPageThree.css";
 
-                <div className="memory-two-quote two-quote-one">
-                    <p>
-                        Այսօր հրաժեշտ ենք տալիս
-                        մանկությանը...
-                    </p>
-                </div>
+function MemoryPageThree() {
+  return (
+    <section className="memory-page-three">
+      <div className="memory-three-container">
+        
+        <div className="memory-three-photo three-photo-one">
+          <img src="/images/7.jpg" alt="Դպրոցական հիշողություն" />
+        </div>
 
-                <div className="memory-two-quote two-quote-two">
-                    <p>
-                        Մի դուռ փակվեց,
-                        որ հազար ճանապարհ
-                        բացվի...
-                    </p>
-                </div>
+        <div className="memory-three-quote three-quote-one">
+          <p>Սա պարզապես ավարտ չէ, այլ նոր ճանապարհի գեղեցիկ սկիզբ...</p>
+        </div>
 
-                <div className="memory-two-photo two-photo-two">
-                    <img src="/images/8.jpg" alt="Հիշողություն 5" />
-                </div>
+        <div className="memory-three-quote three-quote-two">
+          <p>
+            Ամեն հիշողություն մի փոքրիկ լույս է անցած օրերից...
+          </p>
+        </div>
 
-                <div className="memory-two-photo two-photo-three">
-                    <img src="/images/9.jpg" alt="Հիշողություն 6" />
-                </div>
-            </div>
-        </section>
-    );
+        <div className="memory-three-photo three-photo-two">
+          <img src="/images/8.jpg" alt="Դպրոցական հիշողություն" />
+        </div>
+
+        <div className="memory-three-photo three-photo-three">
+          <img src="/images/9.jpg" alt="Դպրոցական հիշողություն" />
+        </div>
+
+      </div>
+    </section>
+  );
 }
 
-export default MemoryPageTwo;
+export default MemoryPageThree;

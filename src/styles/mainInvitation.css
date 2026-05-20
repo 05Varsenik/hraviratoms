@@ -69,46 +69,174 @@
 .last-text {
   font-size: 14px;
   font-style: italic;
-  margin-top: 115px;
+ 
   font-weight: 600;
 }
 
-/* Հեռախոսի համար */
-@media (max-width: 480px) {
+/* =========================
+   RESPONSIVE MEDIA
+   starts from 500px
+========================= */
+
+@media (max-width: 500px) {
   .main-invitation-page {
-    padding: 0;
-    align-items: flex-start;
+    height: auto;
+    min-height: 100vh;
+    padding: 18px;
   }
 
   .invitation-card-wrapper {
-    width: 100%;
-    max-width: 430px;
+    width: min(100%, 360px);
   }
 
   .invitation-text {
-    top: 42%;
-    width: 70%;
+    top: 38%;
+    width: 63%;
+    padding-left: 8px;
   }
 
   .invitation-text h1 {
-    font-size: 31px;
-    margin-bottom: 16px;
+    font-size: 23px;
+    margin-bottom: 9px;
   }
 
   .main-desc {
-    font-size: 10px;
+    font-size: 9.8px;
+    line-height: 1.45;
+    margin-bottom: 12px;
+  }
+
+  .date-info {
+    margin: 8px 0 12px;
   }
 
   .date-info p {
-    font-size: 10.5px;
+    font-size: 11.5px;
+    line-height: 1.45;
   }
 
   .memory-text,
   .honor-text {
-    font-size: 8.8px;
+    font-size: 9.8px;
+    line-height: 1.45;
+    margin-bottom: 9px;
   }
 
   .last-text {
-    font-size: 15px;
+    font-size: 13.5px;
+  }
+}
+
+@media (max-width: 430px) {
+  .invitation-card-wrapper {
+    width: min(100%, 340px);
+  }
+
+  .invitation-text {
+    top: 38%;
+    width: 64%;
+    padding-left: 7px;
+  }
+
+  .invitation-text h1 {
+    font-size: 22px;
+  }
+
+  .main-desc,
+  .memory-text,
+  .honor-text {
+    font-size: 9.4px;
+  }
+
+  .date-info p {
+    font-size: 11px;
+  }
+
+  .last-text {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 390px) {
+  .main-invitation-page {
+    padding: 14px;
+  }
+
+  .invitation-card-wrapper {
+    width: min(100%, 320px);
+  }
+
+  .invitation-text {
+    top: 38%;
+    width: 65%;
+    padding-left: 6px;
+  }
+
+  .invitation-text h1 {
+    font-size: 20px;
+    margin-bottom: 7px;
+  }
+
+  .main-desc,
+  .memory-text,
+  .honor-text {
+    font-size: 9px;
+    line-height: 1.4;
+    margin-bottom: 8px;
+  }
+
+  .date-info {
+    margin: 7px 0 10px;
+  }
+
+  .date-info p {
+    font-size: 10.5px;
+    line-height: 1.4;
+  }
+
+  .last-text {
+    font-size: 12.5px;
+  }
+}
+
+@media (max-width: 360px) {
+  .main-invitation-page {
+    padding: 10px;
+  }
+
+  .invitation-card-wrapper {
+    width: min(100%, 300px);
+  }
+
+  .invitation-text {
+    top: 37.5%;
+    width: 66%;
+    padding-left: 5px;
+  }
+
+  .invitation-text h1 {
+    font-size: 18px;
+    margin-bottom: 6px;
+  }
+
+  .main-desc,
+  .memory-text,
+  .honor-text {
+    font-size: 8.3px;
+    line-height: 1.35;
+    margin-bottom: 7px;
+  }
+
+  .date-info {
+    margin: 6px 0 8px;
+  }
+
+  .date-info p {
+    font-size: 9.7px;
+    line-height: 1.35;
+  }
+
+  .last-text {
+    font-size: 11.5px;
   }
 }

@@ -104,13 +104,13 @@
 }
 
 @media (max-width: 480px) {
-  .cover-wrapper {
+  /* .cover-wrapper {
     width: 100vw;
     max-width: 430px;
-  }
+  } */
 
   .cover-top-text {
-    top: 6%;
+    top: 14%;
   }
 
   .cover-top-text p {
@@ -118,20 +118,49 @@
   }
 
   .cover-top-text h1 {
-    font-size: 31px;
+    font-size: 22px;
   }
 
   .cover-bottom-text {
-    bottom: 7%;
+    bottom: 10%;
   }
 
   .cover-bottom-text h2 {
-    font-size: 25px;
+    font-size: 22px;
   }
 
   .click-text {
-    bottom: 34%;
-    font-size: 12px;
-    padding: 10px 12px;
+    bottom: 24%;
+    font-size: 11px;
+    padding: 6px 8px;
   }
+}
+
+@media (max-width: 330px) {
+  .cover-top-text {
+    top: 14%;
+  }
+
+  .cover-top-text p {
+    font-size: 19px;
+  }
+
+  .cover-top-text h1 {
+    font-size: 19px;
+  }
+
+  .cover-bottom-text {
+    bottom: 6%;
+  }
+
+  .cover-bottom-text h2 {
+    font-size: 19px;
+  }
+
+  .click-text {
+    bottom: 22%;
+    font-size: 11px;
+    padding: 6px 8px;
+  }
+
 }
