@@ -1,0 +1,211 @@
+.memory-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #f4efe8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.memory-container {
+  position: relative;
+  width: min(100vw, 430px);
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(180, 205, 225, 0.22), transparent 35%),
+    radial-gradient(circle at bottom right, rgba(180, 205, 225, 0.18), transparent 35%),
+    #f7f2ec;
+  overflow: hidden;
+}
+
+/* Նկարների ընդհանուր ձև */
+
+.memory-photo {
+  position: absolute;
+  width: 38%;
+  height: 28%;
+  background: #ffffff;
+  padding: 6px;
+  border-radius: 16px;
+  box-shadow:
+    0 15px 30px rgba(62, 84, 110, 0.22),
+    0 5px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: 0.3s ease;
+  z-index: 2;
+
+  opacity: 0;
+  animation: memoryPhotoShow 0.9s ease forwards;
+}
+
+.memory-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 11px;
+  display: block;
+}
+
+/* Առաջին նկար */
+
+.photo-one {
+  top: 6%;
+  left: 8%;
+  transform: rotate(-2deg);
+  animation-delay: 0.2s;
+}
+
+/* Երկրորդ նկար */
+
+.photo-two {
+  top: 40%;
+  right: 8%;
+  transform: rotate(2deg);
+  animation-delay: 0.5s;
+}
+
+/* Երրորդ նկար */
+
+.photo-three {
+  bottom: 7%;
+  left: 8%;
+  transform: rotate(-1.5deg);
+  animation-delay: 0.8s;
+}
+
+/* Hover */
+
+.memory-photo:hover {
+  box-shadow:
+    0 20px 38px rgba(62, 84, 110, 0.28),
+    0 8px 18px rgba(0, 0, 0, 0.14);
+}
+
+.photo-one:hover,
+.photo-two:hover,
+.photo-three:hover {
+  transform: translateY(-4px) scale(1.02) rotate(0deg);
+}
+
+/* Տեքստերի ընդհանուր ձև */
+
+.memory-quote {
+  position: absolute;
+  width: 42%;
+  text-align: center;
+  color: #1f5278;
+  font-family: "Sylfaen", "Georgia", serif;
+  z-index: 3;
+
+  opacity: 0;
+  animation: memoryTextShow 0.9s ease forwards;
+}
+
+.memory-quote p {
+  line-height: 1.45;
+  font-style: italic;
+  font-weight: 600;
+  text-shadow: 0 2px 4px rgba(255, 255, 255, 0.8);
+}
+
+/* Առաջին տեքստ */
+
+.quote-one {
+  font-size: 18px;
+  top: 13%;
+  right: 7%;
+  animation-delay: 0.4s;
+}
+
+/* Երկրորդ տեքստ */
+
+.quote-two {
+  top: 40%;
+  left: 6%;
+  font-size: 18px;
+  animation-delay: 0.7s;
+}
+
+/* Փափուկ դեկորատիվ ֆոն */
+
+.memory-container::before {
+  content: "";
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  top: -35px;
+  right: -35px;
+  border-radius: 50%;
+  background: rgba(115, 152, 187, 0.18);
+  filter: blur(10px);
+}
+
+.memory-container::after {
+  content: "";
+  position: absolute;
+  width: 130px;
+  height: 130px;
+  bottom: -40px;
+  left: -35px;
+  border-radius: 50%;
+  background: rgba(115, 152, 187, 0.14);
+  filter: blur(10px);
+}
+
+/* Անիմացիաներ */
+
+@keyframes memoryPhotoShow {
+  from {
+    opacity: 0;
+    translate: 0 35px;
+  }
+
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+@keyframes memoryTextShow {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Հեռախոսի համար */
+
+@media (max-width: 480px) {
+  .memory-container {
+    width: 100vw;
+    max-width: 430px;
+  }
+
+  .memory-photo {
+    width: 39%;
+    height: 27%;
+    padding: 5px;
+    border-radius: 14px;
+  }
+
+  .memory-photo img {
+    border-radius: 10px;
+  }
+
+  .quote-one {
+    top: 15%;
+    right: 6%;
+    font-size: 17px;
+  }
+
+  .quote-two {
+    top: 47%;
+    left: 6%;
+    font-size: 17px;
+  }
+}

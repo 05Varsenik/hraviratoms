@@ -1,0 +1,114 @@
+.main-invitation-page {
+  width: 100%;
+  height: 100vh;
+  background: #f4efe8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+
+}
+
+.invitation-card-wrapper {
+  position: relative;
+  width: min(100%, 365px);
+   box-shadow: 0 10px 10px rgba(30, 55, 80, 0.20);
+
+}
+
+.invitation-card-img {
+  width: 100%;
+  display: block;
+  border-radius: 6px;
+}
+
+.invitation-text {
+  position: absolute;
+  left: 50%;
+  top: 38%;
+  transform: translateX(-50%);
+  width: 62%;
+  padding-left: 9px;
+  text-align: center;
+  color: #1f5278;
+  font-family: "Sylfaen", "Georgia", serif;
+}
+
+.invitation-text h1 {
+  font-size: 24px;
+  font-weight: 500;
+  font-style: italic;
+  margin-bottom: 10px;
+  line-height: 1.1;
+}
+
+.main-desc {
+  font-size: 10px;
+  line-height: 1.5;
+  margin-bottom: 14px;
+}
+
+.date-info {
+  margin: 10px 0 14px;
+}
+
+.date-info p {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.memory-text,
+.honor-text {
+  font-size: 10px;
+  line-height: 1.55;
+  margin-bottom: 11px;
+}
+
+.last-text {
+  font-size: 14px;
+  font-style: italic;
+  margin-top: 115px;
+  font-weight: 600;
+}
+
+/* Հեռախոսի համար */
+@media (max-width: 480px) {
+  .main-invitation-page {
+    padding: 0;
+    align-items: flex-start;
+  }
+
+  .invitation-card-wrapper {
+    width: 100%;
+    max-width: 430px;
+  }
+
+  .invitation-text {
+    top: 42%;
+    width: 70%;
+  }
+
+  .invitation-text h1 {
+    font-size: 31px;
+    margin-bottom: 16px;
+  }
+
+  .main-desc {
+    font-size: 10px;
+  }
+
+  .date-info p {
+    font-size: 10.5px;
+  }
+
+  .memory-text,
+  .honor-text {
+    font-size: 8.8px;
+  }
+
+  .last-text {
+    font-size: 15px;
+  }
+}
